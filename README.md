@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there, I'm Birgül! 👋
 
-<!--
-**1birguldemir/1birguldemir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a 3rd-year Software Engineering student at Adana Alparslan Türkeş Science and Technology University (ATÜ). I am passionate about solving real-world problems through clean code, focusing on Artificial Intelligence, Data Science, and IoT systems. 
 
-Here are some ideas to get you started:
+### 🚀 What I'm Currently Working On
+* 📡 **IoT & Networking:** Researching and simulating multi-hop routing using NDN-Lite and Contiki-NG within the Cooja environment.
+* 🛰️ **Avionics Software:** Working on sensor integration (MPU6050, BMP180) and communication modules (LoRa) for high-altitude rocket competitions (Teknofest).
+* 📱 **App Development:** Building cross-platform applications, including a state-managed Task Manager app using Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack & Tools
+* **Languages:** Python, C#, Java, SQL, JavaScript (HTML/CSS)
+* **Frameworks & Libraries:** Flutter, Provider, jQuery
+* **Tools & Platforms:** Docker, Cooja Simulator, Git/GitHub
+
+### 📈 Experience
+* **IT Intern @ Değer Demir Çelik A.Ş.** - Shadowed web management operations and advanced my Python programming skills.
+
+### 📫 How to reach me
+* **LinkedIn:** www.linkedin.com/in/birguldemir
+* **Email:** birguldemirx@gmail.com
